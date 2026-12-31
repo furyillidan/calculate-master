@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "updated": "2026-12-31",
+  "rules": {
+    "JPY": {
+      "percent": 9.1,
+      "minimum": 5000,
+      "untaxedFactor": 1.1,
+      "refundsAtDeparture": true,
+      "note": {
+        "zh-Hant": "日本：消費稅 10%，標價含稅時約可退回售價的 9.1%。同一天同一家店要買滿 ¥5,000（未稅，含稅約 ¥5,500）。2026 年 11 月起，結帳時先付含稅價，出境時在機場確認後才退稅。",
+        "en": "Japan: 10% consumption tax, about 9.1% of the tax-included price. Spend at least ¥5,000 before tax (about ¥5,500 with tax) at the same store on the same day. Since November 2026, you pay the tax-included price and get the tax back after a check at the airport when you leave."
+      }
+    },
+    "KRW": {
+      "percent": 7,
+      "minimum": 15000,
+      "note": {
+        "zh-Hant": "韓國：加值稅 10%，扣掉手續費後約退回售價的 7%。同一家店要買滿 ₩15,000。",
+        "en": "Korea: 10% VAT. After fees, about 7% of the price comes back. Spend at least ₩15,000 in one store."
+      }
+    },
+    "EUR": {
+      "percent": 12,
+      "note": {
+        "zh-Hant": "歐元區：各國稅率和門檻不同，扣掉退稅公司手續費後，大約退回售價的 10～15%。",
+        "en": "Eurozone: VAT rates and minimums vary by country. After refund company fees, roughly 10–15% of the price comes back."
+      }
+    },
+    "THB": {
+      "percent": 5,
+      "minimum": 2000,
+      "note": {
+        "zh-Hant": "泰國：加值稅 7%，扣掉手續費後約退回售價的 5%。同一天同一家店要買滿 ฿2,000。",
+        "en": "Thailand: 7% VAT. After fees, about 5% of the price comes back. Spend at least ฿2,000 in one store on the same day."
+      }
+    },
+    "SGD": {
+      "percent": 7,
+      "minimum": 100,
+      "note": {
+        "zh-Hant": "新加坡：消費稅 9%，扣掉手續費後約退回售價的 7%。同一家店要買滿 S$100。",
+        "en": "Singapore: 9% GST. After fees, about 7% of the price comes back. Spend at least S$100 in one store."
+      }
+    },
+    "AUD": {
+      "percent": 9.1,
+      "minimum": 300,
+      "note": {
+        "zh-Hant": "澳洲：消費稅 10%，約可退回售價的 9.1%。同一家店要買滿 A$300。",
+        "en": "Australia: 10% GST, so about 9.1% of the price comes back. Spend at least A$300 in one store."
+      }
+    },
+    "GBP": {
+      "percent": 0,
+      "note": {
+        "zh-Hant": "英國：2021 年起取消觀光客購物退稅。",
+        "en": "UK: tax-free shopping for visitors ended in 2021."
+      }
+    }
+  }
+}
