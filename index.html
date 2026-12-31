@@ -129,10 +129,10 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 <section class="band" id="privacy">
   <div class="wrap">
     <h2>隱私權政策</h2>
-    <p class="meta">生效日期：2026 年 12 月 29 日 ・ 適用 App：鼠算一下（Calcorn，原名 calculate master）iOS 版</p>
+    <p class="meta">生效日期：2026 年 12 月 31 日 ・ 適用 App：鼠算一下（Calcorn，原名 calculate master）iOS 版</p>
     <div class="facts">
       <div class="fact"><b>不需要註冊帳號</b><span>打開就能用，不收集姓名、電話或 Email。</span></div>
-      <div class="fact"><b>照片不會上傳</b><span>文字辨識在你的 iPhone 上完成。只有附在花費上的照片會留在手機裡。</span></div>
+      <div class="fact"><b>資料在你自己手上</b><span>紀錄和照片存在你的 iPhone。打開 iCloud 同步時，也只會存到你自己的 iCloud。</span></div>
       <div class="fact"><b>沒有廣告、沒有追蹤</b><span>不使用分析工具，不跨 App 追蹤你。</span></div>
     </div>
     <p>鼠算一下（英文名 Calcorn，以下稱「本 App」）是一個計算單價、小費、匯率和旅費的工具。本 App 的開發者不會收集、儲存、出售或分享你的個人資料，也沒有自己的伺服器接收你的資料。以下說明本 App 會用到哪些資料、用途是什麼。</p>
@@ -142,21 +142,29 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
       <table class="stack">
         <thead><tr><th>資料</th><th>用途</th><th>存放位置</th></tr></thead>
         <tbody>
-          <tr><td>相機（你按「掃描」「拍菜單」「拍收據」或「加照片」時）</td><td>讀出價格標籤、菜單、收據上的文字和金額，或把照片附在花費上。只有你允許相機權限時才會使用，可以隨時在「設定 → 隱私權與安全性 → 相機」關閉。</td><td>只用來辨識的照片，辨識完就丟掉。附在花費上的（包括拍收據的那張）存在你的裝置，你可以隨時拿掉。都不會上傳</td></tr>
-          <tr><td>你選的照片或截圖</td><td>讀出上面的文字和金額，或附在花費上。使用系統的照片選擇器，本 App 只拿得到你選的照片，看不到其他照片。</td><td>同上：只有附在花費上的會存在你的裝置，不會上傳</td></tr>
-          <tr><td>你輸入的價格、份量、金額</td><td>計算單價、小費和匯率。算匯率、算小費會留下最近的計算紀錄，方便你點回來。</td><td>只存在你的裝置</td></tr>
-          <tr><td>旅行花費、旅程和預算、同行的人的名字、現金錢包、還款紀錄</td><td>算出每天花多少、預算剩多少、誰該給誰多少，並顯示在小工具、動態島和鎖定畫面。</td><td>只存在你的裝置</td></tr>
-          <tr><td>常買清單（商品、價格、店名）</td><td>比較這次和以前的價格。</td><td>只存在你的裝置</td></tr>
-          <tr><td>通知（你打開「提醒」時）</td><td>旅行中每晚提醒你記帳。由手機自己發出，不經過伺服器。</td><td>只在你的裝置</td></tr>
+          <tr><td>相機（你按「掃描」「拍菜單」「拍收據」或「加照片」時）</td><td>讀出價格標籤、菜單、收據上的文字和金額，或把照片附在花費上。只有你允許相機權限時才會使用，可以隨時在「設定 → 隱私權與安全性 → 相機」關閉。</td><td>只用來辨識的照片，辨識完就丟掉。附在花費上的（包括拍收據的那張）存在你的裝置，打開 iCloud 同步時也會存到你自己的 iCloud，你可以隨時拿掉。不會傳給開發者</td></tr>
+          <tr><td>你選的照片或截圖</td><td>讀出上面的文字和金額，或附在花費上。使用系統的照片選擇器，本 App 只拿得到你選的照片，看不到其他照片。</td><td>同上：只有附在花費上的會存下來。做回顧圖卡時另外選的照片不會存</td></tr>
+          <tr><td>位置（你按「用現在的位置」、列出附近的店，或自己打開「記一筆時自動附上現在的位置」時）</td><td>記下這筆花費在哪裡花的，並顯示在花費地圖和回顧圖卡。只在你使用 App 時拿一次，不會在背景追蹤。自動附上預設是關的。不給定位權限也可以打字搜尋地點。</td><td>跟那筆花費存在一起，你可以隨時拿掉。不會傳給開發者；查店名和地址時由 Apple 地圖處理</td></tr>
+          <tr><td>你輸入的價格、份量、金額</td><td>計算單價、小費和匯率。算匯率、算小費會留下最近的計算紀錄，方便你點回來。</td><td>你的裝置；打開 iCloud 同步時，計算紀錄也會存到你自己的 iCloud</td></tr>
+          <tr><td>旅行花費、旅程和預算、同行的人的名字、現金錢包、還款紀錄</td><td>算出每天花多少、預算剩多少、誰該給誰多少，並顯示在小工具、動態島和鎖定畫面。你問 Siri 時，也會用來回答今天花了多少、預算剩多少。</td><td>你的裝置；打開 iCloud 同步時也會存到你自己的 iCloud</td></tr>
+          <tr><td>常買清單（商品、價格、店名）</td><td>比較這次和以前的價格。</td><td>你的裝置；打開 iCloud 同步時也會存到你自己的 iCloud</td></tr>
+          <tr><td>通知（你打開「提醒」時）</td><td>旅行中每晚提醒你記帳，或旅程結束隔天提醒你看回顧。由手機自己發出，不經過伺服器。</td><td>只在你的裝置</td></tr>
           <tr><td>App 設定和上次查到的匯率</td><td>記住你選的幣別、刷卡手續費、外觀，並讓匯率在沒有網路時也能用。</td><td>只存在你的裝置</td></tr>
         </tbody>
       </table>
     </div>
 
+    <h3 id="icloud">iCloud 同步（預設是關的）</h3>
+    <ul>
+      <li>你在「設定」打開後，花費（包括地點和照片）、旅程、同行的人、現金錢包、還款、常買清單和計算紀錄，會存到<b>你自己的 iCloud 私人空間</b>，讓用同一個 Apple 帳號的 iPhone 保持一樣。App 設定不會同步。</li>
+      <li>資料由 Apple 的 iCloud 保管，會用到你的 iCloud 空間。開發者看不到，也拿不到。</li>
+      <li>關掉同步後，手機和 iCloud 上的資料都會留著。要刪掉 iCloud 上的，請按同一個地方的「刪除 iCloud 上的資料」。</li>
+    </ul>
+
     <h3>備份檔，和同一支手機上的其他 App</h3>
     <ul>
-      <li><b>備份檔</b>：你按「備份到檔案」或匯出圖卡、Excel、CSV 時，檔案會存到你自己選的位置或傳給你選的對象，開發者拿不到。備份檔裡有你的花費和旅程，請自己保管好。</li>
-      <li><b>慢遊拾記、懶得趕路</b>：這兩個是同一個開發者的 App。如果你有安裝，慢遊拾記可以在同一支手機上讀取你的旅行花費，本 App 也會讀取懶得趕路的行程日期和地點。資料只在你的手機裡交換，不會上傳。</li>
+      <li><b>備份檔</b>：你按「備份到檔案」或匯出圖卡、Excel、CSV 時，檔案會存到你自己選的位置或傳給你選的對象，開發者拿不到。備份檔和匯出的檔案裡有你的花費，也可能有地點和照片，請自己保管好。</li>
+      <li><b>慢遊拾記、懶得趕路</b>：這兩個是同一個開發者的 App。如果你有安裝，慢遊拾記可以在同一支手機上讀取你的旅行花費（包括地點），本 App 也會讀取懶得趕路的行程日期和地點。這些資料只在你的手機裡交換。</li>
     </ul>
 
     <h3 id="third">二、第三方服務</h3>
@@ -165,16 +173,18 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
       <li><b>GitHub Pages</b>：打開「退稅試算」時，本 App 每天最多一次（或你往下拉重新整理時）從這個支援網站下載各國的退稅規定。這個請求不含任何你的個人資料或你輸入的金額；網站由 GitHub 代管，GitHub 可能會記錄連線的 IP 位址。<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub 隱私權聲明</a></li>
       <li><b>Frankfurter</b>：補記過去日期的花費、手機裡又沒有那天的匯率時，會用日期向它查歷史參考匯率。請求只有日期和幣別代碼，不含花費金額或名稱。<a href="https://frankfurter.dev/" rel="noopener">Frankfurter</a></li>
       <li><b>Apple App Store（App 內購買）</b>：設定頁的「請松鼠吃橡實」是自願的打賞，付款完全由 Apple 處理，開發者看不到你的付款資料或 Apple ID。打賞不會解鎖任何功能。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
-      <li><b>Apple 地圖服務</b>：有安裝懶得趕路時，本 App 會把行程第一個地點的座標交給 iOS 查是哪個國家，用來帶入當地幣別。不使用你的所在位置。</li>
+      <li><b>Apple iCloud</b>：只有你打開 iCloud 同步時才會使用，用來存放和同步你的資料。<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 隱私權政策</a></li>
+      <li><b>Apple 地圖服務</b>：用來顯示花費地圖、搜尋地點、列出附近的店，以及查座標是什麼地方。這時地圖範圍、你打的關鍵字或座標會交給 Apple；用到你現在的位置時，座標也包括在內。有安裝懶得趕路時，也會查行程第一個地點在哪個國家，用來帶入當地幣別。</li>
       <li><b>Apple Vision</b>：掃描時用來辨識文字的系統功能，在你的 iPhone 上執行。</li>
     </ul>
 
     <h3 id="rights">三、你的權利與資料刪除</h3>
     <ul>
-      <li>本 App 沒有帳號，也沒有存在伺服器上的資料，所以沒有需要申請刪除的個人資料。</li>
+      <li>本 App 沒有帳號，開發者也沒有任何你的資料，所以不需要向我申請刪除。</li>
       <li>花費、旅程、照片、常買清單和計算紀錄，都可以在 App 裡自己刪除。</li>
+      <li>打開過 iCloud 同步的話，刪除 App <b>不會</b>刪掉 iCloud 上的資料。請先在「設定」按「刪除 iCloud 上的資料」。</li>
       <li>刪除本 App 時，存在裝置上的資料也會一併刪除。例外：如果你還裝著慢遊拾記或懶得趕路，共用的旅行花費檔會留到這幾個 App 都刪除為止；不想留的話，請先在 App 裡刪掉花費。你自己存出去的備份檔也要自己刪。</li>
-      <li>你可以隨時在 iPhone 的「設定」關閉相機權限；關閉後只是不能拍照，其他功能照常使用。</li>
+      <li>你可以隨時在 iPhone 的「設定」關閉相機或定位權限；關閉後只是不能拍照、不能用現在的位置，其他功能照常使用。</li>
     </ul>
 
     <h3>四、兒童隱私</h3>
@@ -200,8 +210,14 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
         <p>從購物網站拷貝商品名稱，貼到卡片的名稱欄位，份量、件數和價格會自動填好。也可以按名稱旁邊的掃描按鈕，拍價格標籤或選一張網購截圖。掃描後會列出讀到的每一行，點一下就能改成名稱、份量或價格。</p></details>
       <details><summary>常買清單怎麼用？</summary>
         <p>算均價時，在比較結果下面點「記下這次價格」。同一個商品記滿 3 次以上，就會告訴你現在的價格比平常便宜還是貴、可不可以囤。點左上角的籃子可以看每次記的價格。</p></details>
+      <details><summary>兩支 iPhone 怎麼看到一樣的花費？</summary>
+        <p>兩支都登入同一個 Apple 帳號，各自到「設定」打開「iCloud 同步」。第一次會把兩邊的資料合在一起。之後在一台修改或刪除，另一台也會跟著變。沒有馬上更新時，打開 App 等一下，或按「現在同步」。</p></details>
+      <details><summary>花費地圖怎麼用？</summary>
+        <p>記一筆時按「加地點」，可以用現在的位置、選附近的店，或打字搜尋。之後在「算旅費」的旅程卡片下面按「花費地圖」就看得到。出發前買的機票、訂房不會放在地圖上。</p></details>
+      <details><summary>退稅試算的規定準嗎？</summary>
+        <p>退稅比例是大約的數字，規定有變時會自動更新。實際能退多少、要滿多少，以店家和當地規定為準。</p></details>
       <details><summary>要怎麼備份？換手機怎麼辦？</summary>
-        <p>到「設定」按「備份到檔案」，選一個位置（例如 iCloud 雲碟），可以選要不要連照片一起備份。在新手機打開 App，到「設定」按「從備份還原」選那個檔案。還原後 7 天內可以反悔。</p></details>
+        <p>到「設定」按「備份到檔案」，選一個位置（例如 iCloud 雲碟），可以選要不要連照片一起備份。在新手機打開 App，到「設定」按「從備份還原」選那個檔案。打開 iCloud 同步的話，新手機登入同一個 Apple 帳號、打開同步就會有。還原後 7 天內可以反悔。</p></details>
       <details><summary>動態島沒有出現？</summary>
         <p>先在「設定」打開「旅行中顯示在動態島」，再確認今天在旅程的日期裡，然後打開一次 App。系統最多顯示 8 小時，再打開 App 就會接著顯示。沒有動態島的 iPhone 會顯示在鎖定畫面。</p></details>
       <details><summary>掃描讀不到文字？</summary>
@@ -229,16 +245,18 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 <section class="band en" id="english" lang="en">
   <div class="wrap">
     <h2>Privacy Policy &amp; Support (English)</h2>
-    <p class="meta">Effective date: December 29, 2026 · App: Calcorn for iOS (formerly calculate master)</p>
+    <p class="meta">Effective date: December 31, 2026 · App: Calcorn for iOS (formerly calculate master)</p>
     <p>Calcorn is a calculator for unit prices, tips, currency and travel spending. It needs no account, has no ads or analytics, and does not track you. The developer does not collect, store, sell or share your personal data, and runs no server that receives it.</p>
     <h3>Data the app uses</h3>
     <ul>
-      <li><b>Camera (when you scan a price tag, menu or receipt, or add a photo)</b>: to read prices and totals, or to attach a photo to an expense. Text is recognized on your device. Photos used only for reading are discarded; photos attached to an expense, including scanned receipts, are kept on your device until you remove them. Photos are never uploaded.</li>
-      <li><b>Photos and screenshots you choose</b>: picked with the system photo picker, so the app only sees the ones you pick. They are handled the same way as camera photos.</li>
-      <li><b>Expenses, trips and budgets, companion names, cash and repayment records, saved prices and calculation history</b>: stored only on your device.</li>
+      <li><b>Camera (when you scan a price tag, menu or receipt, or add a photo)</b>: to read prices and totals, or to attach a photo to an expense. Text is recognized on your device. Photos used only for reading are discarded; photos attached to an expense, including scanned receipts, are kept on your device until you remove them, and also in your own iCloud if you turn on iCloud Sync. They are never sent to the developer.</li>
+      <li><b>Photos and screenshots you choose</b>: picked with the system photo picker, so the app only sees the ones you pick. They are handled the same way as camera photos. Photos you pick only for a trip recap card are not saved.</li>
+      <li><b>Location (only when you use your current location, list nearby shops, or turn on “Add My Location Automatically”, which is off by default)</b>: to note where an expense was made and show it on the Expense Map and recap card. It is read once while you use the app, never in the background. It is saved with that expense, can be removed any time, and is never sent to the developer. Without permission, you can still search for a place by typing.</li>
+      <li><b>Expenses, trips and budgets, companion names, cash and repayment records, saved prices and calculation history</b>: stored on your device, and also in your own iCloud if you turn on iCloud Sync. If you ask Siri about your spending, they are used to answer you.</li>
+      <li><b>iCloud Sync (off by default)</b>: when you turn it on in Settings, your expenses (including places and photos), trips and other records are stored in your own private iCloud space so iPhones on the same Apple Account stay the same. Apple stores this data; the developer cannot see it. Turning sync off keeps the copy in iCloud. To remove it, tap “Delete Data from iCloud” in the same place.</li>
       <li><b>Notifications (if you turn on Reminders)</b>: sent by your device itself, with no server involved.</li>
-      <li><b>Backups and exports</b>: saved or shared only where you choose. The developer cannot access them.</li>
-      <li><b>Raccollect and Traveloth</b>: two apps by the same developer. If installed on the same device, Raccollect can read your travel expenses, and Calcorn reads trip dates and places from Traveloth. Nothing is uploaded.</li>
+      <li><b>Backups and exports</b>: saved or shared only where you choose. They contain your expenses and may include places and photos. The developer cannot access them.</li>
+      <li><b>Raccollect and Traveloth</b>: two apps by the same developer. If installed on the same device, Raccollect can read your travel expenses, including places, and Calcorn reads trip dates and places from Traveloth. This happens only on your device.</li>
       <li><b>Settings and the last exchange rates</b>: stored only on your device.</li>
     </ul>
     <h3>Third-party services</h3>
@@ -246,11 +264,12 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
       <li><b>ExchangeRate-API</b>: the app downloads public exchange rates. The request contains no personal data or amounts you enter.</li>
       <li><b>GitHub Pages</b>: when the tax refund estimate is on, the app downloads refund rules from this support site at most once a day, or when you pull to refresh. The request contains no personal data or amounts you enter. The site is hosted by GitHub, which may log the IP address of the connection. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a></li>
       <li><b>Frankfurter</b>: provides historical reference rates when you add an expense for a past date. The request contains only the date and currency codes.</li>
-      <li><b>Apple Maps services</b>: if Traveloth is installed, the coordinates of the first place in your itinerary are passed to iOS to look up its country, so the local currency can be filled in. Your own location is not used.</li>
+      <li><b>Apple iCloud</b>: used only if you turn on iCloud Sync, to store and sync your data. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></li>
+      <li><b>Apple Maps services</b>: used to show the Expense Map, search for places, list nearby shops and look up what is at a location. The map area, your search text or the coordinates are sent to Apple, including your current location when you use it. If Traveloth is installed, the first place in your itinerary is also looked up to find its country and local currency.</li>
       <li><b>Apple App Store</b>: optional tips in Settings are in-app purchases handled entirely by Apple. They do not unlock any features. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></li>
     </ul>
     <h3>Deleting your data</h3>
-    <p>There is no account and nothing stored on a server. You can delete your records and photos in the app. Deleting the app removes what it stored on your device, except that the shared expense file stays while Raccollect or Traveloth is still installed. Delete the expenses in the app first if you do not want to keep them. Backup files you saved elsewhere are yours to delete. If this policy changes, I will update the effective date on this page.</p>
+    <p>There is no account, and the developer holds none of your data. You can delete your records and photos in the app. If you have used iCloud Sync, deleting the app does not delete the copy in iCloud, so tap “Delete Data from iCloud” in Settings first. Deleting the app removes what it stored on your device, except that the shared expense file stays while Raccollect or Traveloth is still installed. Delete the expenses in the app first if you do not want to keep them. Backup files you saved elsewhere are yours to delete. If this policy changes, I will update the effective date on this page.</p>
     <h3>Support</h3>
     <p>Questions or feedback: <b>killerneo19@yahoo.com.tw</b>. Please include your iPhone model, iOS version and a screenshot if possible. For refunds of a tip, visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
   </div>
